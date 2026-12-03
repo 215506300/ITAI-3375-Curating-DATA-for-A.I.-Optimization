@@ -1,3 +1,0 @@
-record_id,source_row,individual_id,species,species_scientific,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year,drop_reason
-PAL0708_N4_r3,3,N2A2,Adelie,Pygoscelis adeliae,Torgersen,,,,,unknown,2007,all four body measurements missing; unusable for species classification
-PAL0910_N120_r271,271,N38A2,Gentoo,Pygoscelis papua,Biscoe,,,,,unknown,2009,all four body measurements missing; unusable for species classification
